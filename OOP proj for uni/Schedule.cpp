@@ -1,8 +1,7 @@
 #include <iostream>
 #include "Schedule.h"
 
-Schedule::Schedule(Course c, Lecturer l, Classroom r)
-    : course(c), lecturer(l), classroom(r) {
+Schedule::Schedule(Course c, Lecturer l, Classroom r) : course(c), lecturer(l), classroom(r) {
 }
 
 Schedule::~Schedule() {

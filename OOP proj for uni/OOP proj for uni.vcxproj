@@ -131,7 +131,8 @@
     <ClCompile Include="Classroom.cpp" />
     <ClCompile Include="Course.cpp" />
     <ClCompile Include="Lecturer.cpp" />
-    <ClCompile Include="OOP proj for uni.cpp" />
+    <ClCompile Include="OnlineCourse.cpp" />
+    <ClCompile Include="Main.cpp" />
     <ClCompile Include="Person.cpp" />
     <ClCompile Include="Schedule.cpp" />
   </ItemGroup>

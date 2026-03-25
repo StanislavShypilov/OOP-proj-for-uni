@@ -3,20 +3,17 @@
 int Course::courseCount = 0;
 
 // Конструктор
-Course::Course(std::string title, int credits)
-    : AcademicItem(title), credits(credits) {
+Course::Course(std::string title, int credits) : AcademicItem(title), credits(credits) {
     courseCount++;
 }
 
 // Copy constructor
-Course::Course(const Course& other)
-    : AcademicItem(other.title), credits(other.credits) {
+Course::Course(const Course& other) : AcademicItem(other.title), credits(other.credits) {
     courseCount++;
 }
 
 // Move constructor
-Course::Course(Course&& other) noexcept
-    : AcademicItem(other.title), credits(other.credits) {
+Course::Course(Course&& other) noexcept : AcademicItem(other.title), credits(other.credits) {
     other.credits = 0;
     courseCount++;
 }

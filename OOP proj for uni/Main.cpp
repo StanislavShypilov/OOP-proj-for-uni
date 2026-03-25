@@ -17,8 +17,7 @@ int main() {
     c4.showInfo();
 
     // static
-    std::cout << "Courses count: "
-        << Course::getCourseCount() << std::endl;
+    std::cout << "Courses count: " << Course::getCourseCount() << std::endl;
 
     // оператор +
     Course combined = c2 + c3;

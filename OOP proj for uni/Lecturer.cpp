@@ -1,8 +1,7 @@
 #include <iostream>
 #include "Lecturer.h"
 
-Lecturer::Lecturer(std::string name, std::string department)
-    : Person(name), department(department) {
+Lecturer::Lecturer(std::string name, std::string department) : Person(name), department(department) {
 }
 
 Lecturer::~Lecturer() {
