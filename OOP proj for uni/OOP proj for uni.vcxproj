@@ -127,15 +127,22 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="AcademicItem.cpp" />
     <ClCompile Include="Classroom.cpp" />
     <ClCompile Include="Course.cpp" />
     <ClCompile Include="Lecturer.cpp" />
     <ClCompile Include="OOP proj for uni.cpp" />
+    <ClCompile Include="Person.cpp" />
+    <ClCompile Include="Schedule.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="AcademicItem.h" />
     <ClInclude Include="Classroom.h" />
     <ClInclude Include="Course.h" />
     <ClInclude Include="Lecturer.h" />
+    <ClInclude Include="OnlineCourse.h" />
+    <ClInclude Include="Person.h" />
+    <ClInclude Include="Schedule.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
